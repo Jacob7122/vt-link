@@ -1,0 +1,12 @@
+[package]
+name = "vt-gui"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+vt-core.workspace = true
+eframe.workspace = true
+
+[dev-dependencies]
+egui_kittest = { version = "0.38.1", features = ["wgpu", "eframe"] }
+image = { version = "0.25", default-features = false, features = ["png"] }

@@ -1,0 +1,15 @@
+[package]
+name = "vt-app"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+vt-core.workspace = true
+vt-io.workspace = true
+vt-gui.workspace = true
+eframe.workspace = true
+ctrlc = { version = "3", features = ["termination"] }
+
+[[bin]]
+name = "vt-link"
+path = "src/main.rs"

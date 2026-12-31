@@ -1,0 +1,68 @@
+VT-LINK: WINDOWS SETUP
+======================
+
+For 64-bit Windows 10 and 11. Do steps 1 and 2 once.
+
+
+1. Controller driver (Zadig)
+
+Windows has no driver for this controller. Zadig assigns it Microsoft's
+generic WinUSB driver.
+
+  1. Plug in the controller.
+  2. Download Zadig from https://zadig.akeo.ie and run it.
+  3. Open the Options menu and tick "List All Devices".
+  4. Pick the controller in the list, then check the USB ID field.
+     It must read 0A7B D000.
+
+     STOP if it shows anything else. The list also contains your mouse,
+     keyboard and other hardware. Replacing the wrong driver makes that
+     device stop working until you undo it.
+
+  5. Select "WinUSB" as the new driver (right of the arrow).
+  6. Click "Install Driver" or "Replace Driver" and wait until it is done.
+
+To undo it:
+
+  1. Open Device Manager and find the controller, usually under
+     "Universal Serial Bus devices".
+  2. Right-click it and choose "Uninstall device".
+  3. Tick the option to remove or delete the driver, then confirm.
+  4. Unplug the controller and plug it back in.
+
+The same steps restore another device if you replaced its driver by mistake.
+
+
+2. Virtual Xbox pad (ViGEmBus)
+
+Download the setup file of the latest release (1.22.0), run it, and restart
+if it asks:
+
+  https://github.com/nefarius/ViGEmBus/releases
+
+The ViGEmBus project is retired, so it gets no more updates. Its last release
+is still available and is made for Windows 10 and 11.
+
+Without ViGEmBus, keyboard and mouse bindings still work. Pad bindings do not,
+and VT-LINK shows a warning.
+
+
+3. Start VT-LINK
+
+Run vt-link.exe. The file is not signed, so SmartScreen may warn about an
+unknown publisher. If you got it from a source you trust, choose "More info",
+then "Run anyway".
+
+Nothing is sent to games until you arm the output in VT-LINK.
+
+
+If something does not work
+
+  Controller not found
+      Check that Zadig shows WinUSB as the driver for 0A7B D000.
+  Pad bindings do nothing
+      Check VT-LINK for a ViGEmBus warning. If VT-LINK is already running when
+      you install the driver, the pad connects by itself within a few seconds.
+      Some games need a restart to see it.
+  Keyboard or mouse bindings do nothing in one game
+      If that game runs as administrator, run VT-LINK as administrator too.

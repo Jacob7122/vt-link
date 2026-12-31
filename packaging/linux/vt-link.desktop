@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=VT-LINK
+GenericName=Controller Mapper
+Comment=Map the Steel Battalion controller to a gamepad, keyboard and mouse
+Exec=vt-link
+Icon=vt-link
+Terminal=false
+Categories=Settings;HardwareSettings;
+Keywords=Steel Battalion;controller;gamepad;joystick;mapper;

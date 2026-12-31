@@ -1,0 +1,41 @@
+{
+  "name": "Racing",
+  "category": "RACING",
+  "description": "Forza Horizon style pad layout; set the game to manual shifting (with clutch if you want the third pedal). Real pedal order: right = gas, middle = brake, left = clutch. Steer by twisting the left lever, which springs back to straight; the right stick stays where it is left, so it is not used. Every move of the gear lever up or down sends one shift, so any gate works. Trigger = handbrake, Lock-On = rewind, Main Weapon = camera, thumb stick = look around, Sight Change (press) = horn, Map Zoom = map. Menus: Ignition = A, Cockpit Hatch = B, Start = Menu, Comm 1-4 = D-pad left, up, down, right.",
+  "lamp_mode": "Reactive",
+  "lamp_brightness": 6,
+  "tuning": [
+    {"deadzone": 0.08, "saturation": 0.97, "curve": 1.6, "invert": false, "style": "Position"},
+    {"deadzone": 0.08, "saturation": 0.97, "curve": 1.6, "invert": false, "style": "Position"},
+    {"deadzone": 0.08, "saturation": 0.95, "curve": 1.4, "invert": false, "style": "Position"},
+    {"deadzone": 0.15, "saturation": 0.92, "curve": 1.0, "invert": false, "style": "Position"},
+    {"deadzone": 0.15, "saturation": 0.92, "curve": 1.0, "invert": false, "style": "Position"},
+    {"deadzone": 0.05, "saturation": 0.95, "curve": 1.2, "invert": false, "style": "Position"},
+    {"deadzone": 0.05, "saturation": 0.95, "curve": 1.2, "invert": false, "style": "Position"},
+    {"deadzone": 0.05, "saturation": 0.95, "curve": 1.2, "invert": false, "style": "Position"}
+  ],
+  "bindings": [
+    {"source": {"Axis": "Rotation"}, "target": {"PadAxis": {"axis": "LX", "scale": 1.0}}, "mode": "Hold"},
+    {"source": {"Axis": "SightX"}, "target": {"PadAxis": {"axis": "RX", "scale": 1.0}}, "mode": "Hold"},
+    {"source": {"Axis": "SightY"}, "target": {"PadAxis": {"axis": "RY", "scale": 1.0}}, "mode": "Hold"},
+    {"source": {"Axis": "PedalRight"}, "target": {"PadAxis": {"axis": "RT", "scale": 1.0}}, "mode": "Hold"},
+    {"source": {"Axis": "PedalMiddle"}, "target": {"PadAxis": {"axis": "LT", "scale": 1.0}}, "mode": "Hold"},
+    {"source": {"AxisZone": {"axis": "PedalLeft", "dir": "Pos", "threshold": 0.4}}, "target": {"PadButton": "LB"}, "mode": "Hold"},
+    {"source": {"GearShift": "Pos"}, "target": {"PadButton": "B"}, "mode": "Hold"},
+    {"source": {"GearShift": "Neg"}, "target": {"PadButton": "X"}, "mode": "Hold"},
+    {"source": {"Button": "RightJoyFire"}, "target": {"PadButton": "A"}, "mode": "Hold"},
+    {"source": {"Button": "RightJoyLockOn"}, "target": {"PadButton": "Y"}, "mode": "Hold"},
+    {"source": {"Button": "RightJoyMainWeapon"}, "target": {"PadButton": "RB"}, "mode": "Hold"},
+    {"source": {"Button": "LeftJoySightChange"}, "target": {"PadButton": "RS"}, "mode": "Hold"},
+    {"source": {"Button": "MonitorMapZoom"}, "target": {"PadButton": "Back"}, "mode": "Hold"},
+    {"source": {"Button": "MonitorModeSelect"}, "target": {"PadButton": "RB"}, "mode": "Hold"},
+    {"source": {"Button": "Manipulator"}, "target": {"PadButton": "X"}, "mode": "Hold"},
+    {"source": {"Button": "Ignition"}, "target": {"PadButton": "A"}, "mode": "Hold"},
+    {"source": {"Button": "CockpitHatch"}, "target": {"PadButton": "B"}, "mode": "Hold"},
+    {"source": {"Button": "Start"}, "target": {"PadButton": "Start"}, "mode": "Hold"},
+    {"source": {"Button": "Comm1"}, "target": {"PadButton": "DLeft"}, "mode": "Hold"},
+    {"source": {"Button": "Comm2"}, "target": {"PadButton": "DUp"}, "mode": "Hold"},
+    {"source": {"Button": "Comm3"}, "target": {"PadButton": "DDown"}, "mode": "Hold"},
+    {"source": {"Button": "Comm4"}, "target": {"PadButton": "DRight"}, "mode": "Hold"}
+  ]
+}

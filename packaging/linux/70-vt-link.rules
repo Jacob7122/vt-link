@@ -1,0 +1,4 @@
+# VT-LINK: lets the logged-in user talk to the Steel Battalion controller and
+# create virtual input devices. Must sort before 73-seat-late.rules (uaccess).
+SUBSYSTEM=="usb", ENV{DEVTYPE}=="usb_device", ATTR{idVendor}=="0a7b", ATTR{idProduct}=="d000", MODE="0660", TAG+="uaccess"
+KERNEL=="uinput", SUBSYSTEM=="misc", TAG+="uaccess", OPTIONS+="static_node=uinput"

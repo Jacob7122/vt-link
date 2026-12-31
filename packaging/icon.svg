@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    <linearGradient id="steel" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5c6756"/><stop offset=".5" stop-color="#2c332a"/><stop offset="1" stop-color="#121611"/></linearGradient>
+    <radialGradient id="well" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#2f5a08"/><stop offset=".65" stop-color="#0d1d05"/><stop offset="1" stop-color="#030602"/></radialGradient>
+    <radialGradient id="core" cx=".45" cy=".42" r=".6"><stop offset="0" stop-color="#fbffd8"/><stop offset=".28" stop-color="#d6ff5a"/><stop offset=".6" stop-color="#9bf00b"/><stop offset="1" stop-color="#3c7404"/></radialGradient>
+    <radialGradient id="glow" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#9bf00b" stop-opacity=".75"/><stop offset="1" stop-color="#9bf00b" stop-opacity="0"/></radialGradient>
+    <clipPath id="foot"><path d="M20 206H236V212L212 240H44L20 216Z"/></clipPath>
+  </defs>
+  <path d="M46 8H236L248 20V206L210 248H20L8 236V48Z" fill="#050805"/>
+  <path d="M48 14H232L242 24V204L208 242H24L14 232V50Z" fill="url(#steel)"/>
+  <path d="M48 15H232L241 24" fill="none" stroke="#c9d6bd" stroke-opacity=".7" stroke-width="3"/>
+  <path d="M15 50L48 15" fill="none" stroke="#c9d6bd" stroke-opacity=".45" stroke-width="3"/>
+  <g clip-path="url(#foot)"><path d="M0 206H256V242H0Z" fill="#14130a"/>
+    <path d="M10 242l36-36h18l-36 36zM46 242l36-36h18l-36 36zM82 242l36-36h18l-36 36zM118 242l36-36h18l-36 36zM154 242l36-36h18l-36 36zM190 242l36-36h18l-36 36z" fill="#e0a416"/></g>
+  <circle cx="128" cy="113" r="86" fill="#050805"/><circle cx="128" cy="113" r="80" fill="url(#well)"/>
+  <circle cx="128" cy="113" r="72" fill="url(#glow)"/>
+  <g fill="none" stroke="#7d8b72" stroke-width="13"><path d="M128 43A70 70 0 0 1 188.600 78"/><path d="M188.600 148A70 70 0 0 1 128 183"/><path d="M67.400 148A70 70 0 0 1 67.400 78"/></g>
+  <g fill="none" stroke="#dff5c0" stroke-width="2.500" stroke-opacity=".8"><path d="M128 38A75 75 0 0 1 193 75.500"/><path d="M193 150.500A75 75 0 0 1 128 188"/><path d="M63 150.500A75 75 0 0 1 63 75.500"/></g>
+  <path d="M126 64C152 60 172 82 171 106C173 132 156 160 129 160C104 164 84 142 86 116C82 88 102 66 126 64Z" fill="#6fb808" fill-opacity=".55"/>
+  <path d="M124 76C146 74 160 92 159 112C160 134 144 149 126 148C106 148 95 132 97 113C96 92 106 78 124 76Z" fill="url(#core)"/>
+  <path d="M128 48V74M128 152V178M63 113H89M167 113H193" stroke="#e9ffc4" stroke-width="5"/>
+</svg>
